@@ -11,4 +11,4 @@ click Submit button -> `POST /account/<token>` -> CreateAccount service -> `POST
 ## Login
 click Login link (or redirected) -> `GET /auth/login` -> login view
 
-click Login button -> 'POST /auth/login` -> AuthenticateAccount service -> `POST <API_URL>/auth/authenticate` -> (API authenticate account) -> redirect to `/`
+click Login button -> `POST /auth/login` -> AuthenticateAccount service -> `POST <API_URL>/auth/authenticate` -> (API authenticate account) -> redirect to `/`
