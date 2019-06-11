@@ -11,4 +11,7 @@ click Submit button -> `POST /account/<token>` -> CreateAccount service -> `POST
 ## Login
 click Login link (or redirected) -> `GET /auth/login` -> login view
 
-click Login button -> `POST /auth/login` -> AuthenticateAccount service -> `POST <API_URL>/auth/authenticate` -> (API authenticate account) -> redirect to `/`
+click Login button -> `POST /auth/login` -> AuthenticateAccount service -> `POST <API_URL>/auth/authenticate` -> (API authenticate account) -> redirect to `/pdfs`
+
+## Login with GitHub
+click GitHub Sign-in button -> `GET <GH_OAUTH_URL>?client_id=<GH_CLIENT_ID>&scope=<GH_SCOPE>` -> (GitHub authenticate account) -> `GET /auth/sso_callback` -> AuthorizeGithubAccount service -> redirect to `/pdfs`
